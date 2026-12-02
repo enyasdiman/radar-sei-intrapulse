@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.asv
+*.mex*
+.DS_Store
+Thumbs.db
+data/external/
